@@ -1,0 +1,14 @@
+﻿testing of a input ranging from 0 to 120 both inclusive using boundary value analysis and equivalent partitioning ,,,,,
+ID,input,technice,valid or invalid,expected result,comment
+TC-01,-1,BVA,invalid,"error shown, form not saved",
+TC-02,0,BVA,valid,"no error, form saved",
+TC-03,1,BVA,valid,"no error, form saved",
+TC-04,119,BVA,valid,"no error, form saved",
+TC-05,120,BVA,valid,"no error, form saved",
+TC-06,121,BVA,invalid,"error shown, form not saved",
+TC-07,50,equivalent partitioning,valid,"no error, form saved","ep not just applies for numeric, for non numeric divide into category and pick one from each category"
+TC-08,blank ,equivalent partitioning,invalid,"error shown, form not saved","ep not just applies for numeric, for non numeric divide into category and pick one from each category"
+TC-09,50.4,equivalent partitioning,invalid,"error shown, form not saved","ep not just applies for numeric, for non numeric divide into category and pick one from each category"
+TC-10,abcd,equivalent partitioning,invalid,"error shown, form not saved","ep not just applies for numeric, for non numeric divide into category and pick one from each category"
+TC-11,#$#,equivalent partitioning,invalid,"error shown, form not saved","ep not just applies for numeric, for non numeric divide into category and pick one from each category"
+question: which real patients would be blocked by age > 0,patient of age 0 like 0 years 10 months,,,,
