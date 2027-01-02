@@ -1,0 +1,33 @@
+DECISION TABLE,,
+,,
+"Fee paid, and cancelled 24 hours or more before ? full refund",,
+"Fee paid, and cancelled later than that ? no refund",,
+Fee not paid ? just cancelled,,
+,,
+,,
+fee paid or no,cancelled >= 24 hrs before the appointment,output
+n,"""-""",just cancelled
+y,n,no refund
+y,y,full refund
+,,
+,,
+STATE TRANSITION ,,
+,,
+A new appointment is Booked,,
+The clinic confirms it ? Confirmed,,
+The patient arrives after confirmation ? Checked-in,,
+The doctor finishes ? Completed,,
+The patient can cancel only while it is Booked or Confirmed ? Cancelled,,
+,,
+"1. List all valid transitions, like State --event--> State. There are 5.",,
+"2. Give 2 invalid transitions you would test, and say why each must be blocked.",,
+,,
+,,
+current state,action,new state/ transitioned state
+booked,clinic confirms it,confirmed
+confirmed,patient checks in,checked in 
+checked in,doctor finishes,completed
+booked,patient cancels it,cancelled
+confirmed,patient cancels it,cancelled
+checked in,patients cancels it,INVALID
+completed,patient cancels it,INVALID
