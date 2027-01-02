@@ -4,7 +4,7 @@ create empty object call seen, for each character if its not in seen add it, if 
 after the loop return null
 complexity O(n) at worst it will iterate through each character once
 edge cases: empty string
-note spaces are ignored
+note spaces are ignored using  text = text.replaceAll(" ", "");
 */
 
 function firstRepeatingChar(text) {
